@@ -1,0 +1,115 @@
+khadamati/
+├── app/
+│   ├── (auth)/
+│   │   ├── login/
+│   │   │   └── page.tsx
+│   │   ├── register/
+│   │   │   ├── client/
+│   │   │   │   └── page.tsx
+│   │   │   ├── artisan/
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── forgot-password/
+│   │   │   └── page.tsx
+│   │   └── layout.tsx
+│   ├── (dashboard)/
+│   │   ├── client/
+│   │   │   ├── page.tsx
+│   │   │   ├── requests/
+│   │   │   ├── messages/
+│   │   │   ├── reviews/
+│   │   │   └── settings/
+│   │   ├── artisan/
+│   │   │   ├── page.tsx
+│   │   │   ├── profile/
+│   │   │   ├── portfolio/
+│   │   │   ├── requests/
+│   │   │   ├── messages/
+│   │   │   ├── earnings/
+│   │   │   └── settings/
+│   │   ├── admin/
+│   │   │   ├── page.tsx
+│   │   │   ├── users/
+│   │   │   ├── artisans/
+│   │   │   ├── verifications/
+│   │   │   ├── services/
+│   │   │   ├── reviews/
+│   │   │   ├── reports/
+│   │   │   └── settings/
+│   │   └── layout.tsx
+│   ├── (public)/
+│   │   ├── page.tsx
+│   │   ├── services/
+│   │   │   └── [slug]/
+│   │   │       └── page.tsx
+│   │   ├── search/
+│   │   │   └── page.tsx
+│   │   ├── artisan/
+│   │   │   └── [id]/
+│   │   │       └── page.tsx
+│   │   ├── create-request/
+│   │   │   └── page.tsx
+│   │   └── layout.tsx
+│   ├── api/
+│   │   ├── auth/
+│   │   ├── artisans/
+│   │   ├── requests/
+│   │   ├── reviews/
+│   │   ├── messages/
+│   │   ├── notifications/
+│   │   ├── upload/
+│   │   └── admin/
+│   ├── favicon.ico
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── sitemap.ts
+├── components/
+│   ├── ui/
+│   ├── layout/
+│   │   ├── Header.tsx
+│   │   ├── Footer.tsx
+│   │   └── Sidebar.tsx
+│   ├── forms/
+│   ├── search/
+│   ├── artisan/
+│   ├── reviews/
+│   └── common/
+├── hooks/
+│   ├── useAuth.ts
+│   ├── useDarkMode.ts
+│   ├── useDebounce.ts
+│   └── useNotifications.ts
+├── lib/
+│   ├── supabase/
+│   │   ├── client.ts
+│   │   ├── server.ts
+│   │   └── middleware.ts
+│   ├── utils/
+│   ├── validations/
+│   └── constants/
+├── types/
+│   ├── user.ts
+│   ├── artisan.ts
+│   ├── request.ts
+│   └── index.ts
+├── services/
+│   ├── auth.service.ts
+│   ├── artisan.service.ts
+│   ├── request.service.ts
+│   └── notification.service.ts
+├── public/
+│   ├── images/
+│   ├── icons/
+│   └── locales/
+├── supabase/
+│   └── migrations/
+├── styles/
+├── .env.example
+├── .gitignore
+├── package.json
+├── tsconfig.json
+├── tailwind.config.ts
+├── next.config.js
+├── middleware.ts
+├── README.md
+└── LICENSE
